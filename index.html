@@ -19,7 +19,6 @@
   p, li { color: #c8ccd6; }
   ul { padding-left: 20px; }
   li { margin-bottom: 8px; }
-  .tagline { color: #8a909e; margin-bottom: 40px; font-style: italic; }
   .updated { color: #8a909e; font-size: 0.9em; }
   a { color: #4cc38a; }
   .highlight { background: #161a22; border-left: 3px solid #4cc38a; padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
@@ -28,75 +27,67 @@
 <body>
 
 <h1>TrackRSmackR Privacy Policy</h1>
-<p class="tagline">Stop cookies. Block trackers. Reclaim your data.</p>
-<p class="updated">Last updated: March 2026</p>
+<p class="updated">Last updated: December 21, 2026</p>
+<p>This covers TrackRSmackR (the free Chrome extension), TrackRSmackR Pro (the paid Chrome extension) and the TrackRSmackR proxy for Mac.</p>
 
 <div class="highlight">
-  <strong>The short version:</strong> TrackRSmackR processes everything locally on your device. We collect nothing. We store nothing on our servers. We have no servers. Your data never leaves your browser.
+  <strong>The short version:</strong> The software does its work on your computer and sends us nothing. We have no servers that receive your browsing, your cookies or your settings. If you buy Pro, Stripe handles the payment and we get your email address so we can send you your key.
 </div>
 
-<h2>1. Who We Are</h2>
-<p>TrackRSmackR is a browser extension developed by Briar Morgan Greenway, an independent developer. Contact: <a href="mailto:privacy@trackrsmackr.com">privacy@trackrsmackr.com</a></p>
+<h2>1. Who we are</h2>
+<p>TrackRSmackR is made by Briar Morgan Greenway and offered by ThinkWell Labs. Contact: <a href="mailto:privacy@cookiebouncer.app">privacy@cookiebouncer.app</a></p>
 
-<h2>2. What Data TrackRSmackR Accesses</h2>
-<p>TrackRSmackR accesses the following data solely to perform its privacy protection functions:</p>
+<h2>2. What the extensions look at</h2>
 <ul>
-  <li><strong>Cookie data</strong> — TrackRSmackR reads, classifies, and manages cookies in your browser to identify and neutralize trackers.</li>
-  <li><strong>Browsing activity</strong> — Domain names of sites you visit are used to apply your configured policy rules (blocklist, allowlist, context rules). URLs are processed locally and immediately discarded.</li>
-  <li><strong>Extension storage</strong> — Your policy settings, allowlists, blocklists, and the encrypted Cookie Vault are stored locally in Chrome extension storage on your device.</li>
+  <li><strong>Cookies</strong>, to find trackers and to replace, shorten or remove them.</li>
+  <li><strong>The addresses of sites you visit</strong>, to apply your settings to the right site.</li>
+  <li><strong>The names of items that sites store in your browser</strong> (Pro only), to remove those that known trackers use. The contents are not read.</li>
+  <li><strong>The kinds of fields on a page</strong>, such as whether there is a password box, and signs that a page is broken. What you type is not read.</li>
 </ul>
 
-<h2>3. What We Do NOT Collect</h2>
+<h2>3. What stays on your computer</h2>
+<p>The extensions keep the following in Chrome's extension storage on your computer. It is not sent anywhere, and Chrome deletes it when you remove the extension.</p>
 <ul>
-  <li>We do not collect any personal information</li>
-  <li>We do not collect browsing history</li>
-  <li>We do not collect cookie contents or values</li>
-  <li>We do not collect usage statistics or analytics</li>
-  <li>We do not use telemetry of any kind</li>
-  <li>We do not transmit any data to any external server</li>
-  <li>We do not sell, share, or monetize any data</li>
-  <li>We do not have a database of users</li>
-  <li>We do not know who you are</li>
+  <li>Your settings, your list of trusted sites, and your license key if you have one.</li>
+  <li>Encrypted copies of some cookies. The key is stored on the same computer.</li>
+  <li>An activity log with the site, the cookie's name and what was done. It never includes a cookie's value.</li>
+  <li>Names of sites where a tracker was removed, a script was stopped, a page looked broken or a sensitive form was seen.</li>
 </ul>
 
-<h2>4. Local-Only Architecture</h2>
-<p>TrackRSmackR is built on a strict local-only principle:</p>
+<h2>4. What we collect through the software</h2>
+<p>Nothing. The extensions make no network requests: no analytics, no crash reports, no license check online. Chrome itself updates them from the Chrome Web Store.</p>
+
+<h2>5. If you buy TrackRSmackR Pro</h2>
 <ul>
-  <li><strong>All processing happens on your device.</strong> Cookie classification, policy enforcement, fingerprint detection, and audit logging occur entirely within your browser.</li>
-  <li><strong>The Cookie Vault is encrypted locally.</strong> Cookie values stored in the Vault are encrypted with AES-GCM using a key that lives only in your local extension storage.</li>
-  <li><strong>The Quarantine is ephemeral.</strong> The in-memory Quarantine key is destroyed when your browser session ends. Quarantined cookies do not persist.</li>
-  <li><strong>Audit logs are local.</strong> The Recent Activity log exists only in your browser and is never transmitted anywhere.</li>
-  <li><strong>No network calls.</strong> TrackRSmackR does not make any outbound network requests. There are no analytics endpoints, no update pings beyond Chrome's standard extension update mechanism, and no data collection infrastructure of any kind.</li>
+  <li><a href="https://stripe.com/privacy">Stripe</a> takes the payment. We never see your full card number.</li>
+  <li>Stripe shows us your email address, your name, your billing address if it was asked for, and the payment itself. We use them to send you your key, answer you, give refunds, and keep the tax records the law requires.</li>
+  <li>We keep a list that matches each key we issued to its payment, so that we can replace or cancel it.</li>
+  <li>Your key contains a random number and a date, not your name or email. We cannot see where or whether it is used.</li>
+  <li>We do not sell or share this information, and we do not use it for advertising.</li>
+</ul>
+<p>To see, correct or delete what we hold about your purchase, write to us. We may have to keep payment records for as long as tax law requires.</p>
+
+<h2>6. Chrome permissions</h2>
+<ul>
+  <li><strong>cookies</strong>: to read, replace, shorten and remove tracking cookies.</li>
+  <li><strong>storage</strong>: to keep the items in section 3 on your computer.</li>
+  <li><strong>alarms</strong>: to run regular clean-ups and shorten cookies on time.</li>
+  <li><strong>declarativeNetRequest</strong>: to refuse cookies from sites whose tracking cookies keep coming back.</li>
+  <li><strong>Access to all sites</strong>: trackers are on every site, and Chrome allows cookies and pages to be changed only with access to the site they belong to.</li>
 </ul>
 
-<h2>5. Permissions</h2>
-<p>TrackRSmackR requests the following Chrome permissions, used exclusively for privacy protection:</p>
-<ul>
-  <li><strong>cookies</strong> — to read, classify, and remove tracking cookies</li>
-  <li><strong>storage</strong> — to save your settings and encrypted Vault locally</li>
-  <li><strong>alarms</strong> — to run timed cookie decay cycles</li>
-  <li><strong>tabs / webNavigation</strong> — to apply context-aware policy rules based on the current domain</li>
-  <li><strong>declarativeNetRequest</strong> — to strip tracking cookies at the network level on flagged domains</li>
-</ul>
-<p>No permission is used for any purpose other than protecting your privacy.</p>
+<h2>7. The proxy for Mac</h2>
+<p>The proxy runs on your Mac and passes your internet traffic through itself to remove trackers. To do that it decrypts most of that traffic on your Mac. It keeps no browsing history and sends us nothing. Banks, health sites, password managers, sign-in pages and government sites are passed through unopened by default.</p>
+<p>To find the addresses of websites, it asks an encrypted name service, <a href="https://quad9.net/privacy/policy/">Quad9</a> by default. Quad9 therefore receives the names of the sites you visit. You can choose another service or your Mac's own.</p>
 
-<h2>6. Third Parties</h2>
-<p>TrackRSmackR does not integrate with, report to, or share data with any third party. There are no analytics SDKs, advertising networks, crash reporters, or external services embedded in the extension.</p>
+<h2>8. Children</h2>
+<p>The software collects no information from anyone, including children under 13. Purchases are meant for adults.</p>
 
-<h2>7. Children's Privacy</h2>
-<p>TrackRSmackR does not knowingly collect any information from anyone, including children under 13. Because we collect no data at all, there is no special handling required.</p>
+<h2>9. Changes</h2>
+<p>If this policy changes, the date at the top changes too. If the software ever starts sending anything anywhere, we will say so in the extension before it happens.</p>
 
-<h2>8. Changes to This Policy</h2>
-<p>If this policy changes materially, we will update the date at the top of this page and note the change in the extension's Chrome Web Store listing. Continued use of the extension after a policy update constitutes acceptance of the updated policy.</p>
-
-<h2>9. Contact</h2>
-<p>Questions about this privacy policy can be directed to:<br>
-<a href="mailto:privacy@trackrsmackr.com">privacy@trackrsmackr.com</a><br>
-<a href="https://trackrsmackr.com">trackrsmackr.com</a></p>
-
-<div class="highlight">
-  TrackRSmackR was built to protect your privacy. A privacy tool that compromises your privacy is not a privacy tool. We mean it.
-</div>
+<h2>10. Contact</h2>
+<p><a href="mailto:privacy@cookiebouncer.app">privacy@cookiebouncer.app</a> · <a href="https://cookiebouncer.app">cookiebouncer.app</a></p>
 
 </body>
 </html>
