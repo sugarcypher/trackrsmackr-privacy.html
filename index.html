@@ -43,7 +43,7 @@
   <li><strong>The addresses of sites you visit</strong>, to apply your settings to the right site.</li>
   <li><strong>What sites store in your browser</strong> (Pro only), to remove entries that known trackers use, and to notice whether something there is your own work before it is removed.</li>
   <li><strong>The kinds of fields on a page</strong>, such as whether there is a password box, and signs that a page is broken.</li>
-  <li><strong>That you typed, clicked or drew</strong> (Pro only), to know where you are signed in and what may be your own work. For that, text you type into a page is compared, on that page, with what the site saves in your browser. Only the answer, yes or no, is passed on inside the extension. Passwords and codes are never read: only that a field was filled in and sent. What you type is not sent anywhere, and nothing of it is kept, apart from the next point.</li>
+  <li><strong>That you typed, clicked or drew</strong> (Pro only), to know where you are signed in and what may be your own work. For that, text you type or paste into a page is compared, on that page, with what the site saves in your browser. Only the answer, yes or no, is passed on inside the extension. Passwords and codes are never read: only that a field was filled in and sent. What you type is not sent anywhere, and nothing of it is kept, apart from the next point.</li>
   <li><strong>An email address or phone number you type into a page</strong> (Pro only), to recognize it in what that page sends to other companies, and hold it back. It is kept in memory while you are on that site and for a quarter of an hour after. It is never written down and never sent. You can turn this off.</li>
   <li><strong>What a page sends to other companies</strong> (Pro only), to look for that address and for others' in disguise. It is looked at as it leaves, and not kept.</li>
   <li><strong>The addresses a page loads from other companies</strong> (Pro only), to notice when one of its cookies is passed on, and which companies may have left something there that has to go when you leave. The addresses are compared and thrown away; the companies' names are kept until you leave the site.</li>
@@ -58,7 +58,7 @@
   <li>An activity log with the site, the cookie's name and what was done. It never includes a cookie's value.</li>
   <li>When protection was off, and why (Pro only).</li>
   <li>Names of sites where a tracker was removed, a script or a request was stopped, a page looked broken or a sensitive form was seen, and of the companies those requests were for. Never what was in them.</li>
-  <li>Where you are signed in, and questions waiting for your answer (Pro only). Sites you are visiting are noted too, with the companies that answered inside them, until you leave.</li>
+  <li>Where you are signed in, whether you made something there and how much room it takes, never what it is, and questions waiting for your answer (Pro only). Sites you are visiting are noted too, with the companies that answered inside them, until you leave.</li>
 </ul>
 <p>Pro has a button that throws out the activity log and the other notes that name sites. Clearing Chrome's history does not. Cookies it has taken are kept in memory only, so that you can have them back, and are gone when you quit Chrome. Nothing about private windows is written down.</p>
 
@@ -84,7 +84,8 @@
   <li><strong>browsingData</strong> (Pro only): to wipe the storage of a site when you leave it, what Chrome keeps with its cookies, and the part of Chrome's cache used meanwhile. Your history, passwords and downloads are not touched.</li>
   <li><strong>privacy</strong> (Pro only): to turn off cookies from other sites and Chrome's ad features, and to keep video-call functions from giving away your address behind a VPN. Chrome gets its own settings back when protection ends.</li>
   <li><strong>webRequest</strong> (Pro only): to see, without changing anything, who sent a tab to an address, which tells a real sign-in from a faked one; which companies answer inside a page; and which requests our own rules stopped. It keeps no list of the pages you open.</li>
-  <li><strong>declarativeNetRequest</strong>: to refuse cookies from sites whose tracking cookies keep coming back. In Pro also to refuse requests to companies that put a name to visitors and requests that carry an email address in disguise, to cut personal numbers out of links, and to remove headers that tie a session to your computer or reveal your real device.</li>
+  <li><strong>declarativeNetRequest</strong>: to refuse cookies from sites whose tracking cookies keep coming back. In Pro also to refuse requests to companies that put a name to visitors and requests that carry an email address or phone number in disguise, to cut personal numbers out of links, and to remove headers that tie a session to your computer or reveal your real device.</li>
+  <li><strong>scripting</strong> (Pro only): to put the extension's own page scripts into tabs that were open before it was installed, updated or switched on, so that it notices a sign-in there, and to run one of them first on sites you exempted. No code is ever fetched from anywhere.</li>
   <li><strong>Access to all sites</strong>: trackers are on every site, and Chrome allows cookies and pages to be changed only with access to the site they belong to.</li>
 </ul>
 
@@ -92,13 +93,16 @@
 <p>The proxy runs on your Mac and passes your internet traffic through itself to remove trackers. To do that it decrypts most of that traffic on your Mac. It keeps no browsing history and sends us nothing. Banks, health sites, password managers, sign-in pages and government sites are passed through unopened by default.</p>
 <p>To find the addresses of websites, it asks an encrypted name service, <a href="https://quad9.net/privacy/policy/">Quad9</a> by default. Quad9 therefore receives the names of the sites you visit. You can choose another service or your Mac's own.</p>
 
-<h2>8. Children</h2>
+<h2>8. Our website</h2>
+<p>cookiebouncer.app has no analytics, no ads and no cookies of ours. GitHub hosts it and logs visitors' internet addresses for security. Its fonts come from Google, which sees your address when you open a page. The video comes from YouTube, and only once you press play.</p>
+
+<h2>9. Children</h2>
 <p>The software collects no information from anyone, including children under 13. Purchases are meant for adults.</p>
 
-<h2>9. Changes</h2>
+<h2>10. Changes</h2>
 <p>If this policy changes, the date at the top changes too. If the software ever starts sending anything anywhere, we will say so in the extension before it happens.</p>
 
-<h2>10. Contact</h2>
+<h2>11. Contact</h2>
 <p><a href="mailto:privacy@cookiebouncer.app">privacy@cookiebouncer.app</a> · <a href="https://cookiebouncer.app">cookiebouncer.app</a></p>
 
 </body>
