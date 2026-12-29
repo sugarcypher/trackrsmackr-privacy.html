@@ -55,6 +55,7 @@
 <ul>
   <li>Your settings, your list of trusted sites, and your license key if you have one.</li>
   <li>Encrypted copies of some cookies (versions 1.x only). The key is stored on the same computer.</li>
+  <li>Which cookies you told it to keep or to smack (Pro only): the site, the cookie's name, the company that set it if that was another one, and your choice. Never the cookie's value.</li>
   <li>An activity log with the site, the cookie's name and what was done. It never includes a cookie's value.</li>
   <li>When protection was off, and why (Pro only).</li>
   <li>Names of sites where a tracker was removed, a script or a request was stopped, a page looked broken or a sensitive form was seen, and of the companies those requests were for. Never what was in them.</li>
@@ -91,7 +92,7 @@
 
 <h2>7. The proxy for Mac</h2>
 <p>The proxy runs on your Mac and passes your internet traffic through itself to remove trackers. To do that it decrypts most of that traffic on your Mac. It keeps no browsing history and sends us nothing. Banks, health sites, password managers, sign-in pages and government sites are passed through unopened by default.</p>
-<p>To find the addresses of websites, it asks an encrypted name service, <a href="https://quad9.net/privacy/policy/">Quad9</a> by default. Quad9 therefore receives the names of the sites you visit. You can choose another service or your Mac's own.</p>
+<p>To find the addresses of websites, it asks an encrypted name service, <a href="https://quad9.net/privacy/policy/">Quad9</a> by default. Quad9 therefore receives the names of the sites you visit. When Quad9 is slow or does not answer, the proxy asks <a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare</a> as well, which then receives those names, too. You can choose one service, and then only that one is asked, or your Mac's own.</p>
 <p>The app that sets the proxy up downloads its engine from mitmproxy.org and a list of trackers from GitHub. When it sets the proxy up or switches it on, it opens example.com, and if that fails wikipedia.org and github.com, to see whether websites still open. As on any visit, they see your internet address. We learn nothing of it.</p>
 
 <h2>8. Our website</h2>
